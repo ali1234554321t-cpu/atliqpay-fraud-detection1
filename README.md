@@ -73,6 +73,39 @@ Screenshots: add yours to `images/` (pipeline graph, Fraud Ops app, MLflow run, 
 - Simulated data and a simple, interpretable model. Real fraud systems face concept drift, label delay, and adversaries.
 - The scheduled refresh job in `05_govern_and_genie.py` failed to create in my workspace (it could not find the pipeline by name), so I skipped it and ran each stage manually.
 - No automated tests.
+- ### Screenshots
+
+**Pipeline (bronze → silver → gold)**
+
+![Pipeline graph](images/pipline.png)
+
+**Model metrics and feature weights (MLflow)**
+
+![Model weights and metrics](images/MLFLOW.png)
+
+**Fraud Ops app: overview**
+
+![Fraud Ops overview](images/overview.png)
+
+**Review queue**
+
+![Review queue](images/review%20qeueu.png)
+
+**Risky accounts**
+
+![Risky accounts](images/Risk%20acount.png)
+
+**Editable guard rules**
+
+![Rules](images/Rules.png)
+
+**Demo page**
+
+![Demo](images/Demo.png)
+
+**Genie answering the CFO question**
+
+![Genie answer](images/genie%201.png)
 
 ## Skills demonstrated
 
