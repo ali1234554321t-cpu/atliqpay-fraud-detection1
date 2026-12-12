@@ -106,6 +106,7 @@ Screenshots: add yours to `images/` (pipeline graph, Fraud Ops app, MLflow run, 
 **Genie answering the CFO question**
 
 ![Genie answer](images/genie%201.png)
+![Architecture](images/architecture.png)
 
 ## Skills demonstrated
 
